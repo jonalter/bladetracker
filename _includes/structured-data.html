@@ -3,8 +3,8 @@
   "@context": "https://schema.org",
   "@type": "MobileApplication",
   "name": "BladeTracker",
-  "description": "Professional ice hockey skate blade sharpening tracker for iPhone and iPad. Log sharpenings, track blade swaps, manage multiple pairs of steel, and sync across devices with iCloud.",
-  "operatingSystem": "iOS 17+",
+  "description": "Skate sharpening log for iPhone and iPad. Log every sharpening with the hollow (ROH), date, shop and cost, track blade swaps across multiple sets of steel, add notes on how the edges felt, and sync across devices with iCloud.",
+  "operatingSystem": "iOS 18.2+",
   "applicationCategory": "SportsApplication",
   "offers": {
     "@type": "Offer",
@@ -13,10 +13,13 @@
   },
   "author": {
     "@type": "Person",
-    "name": "Jon Alter"
+    "name": "Jon Alter",
+    "alternateName": "Jonathan Alter",
+    "url": "https://github.com/jonalter"
   },
-  "screenshot": "https://jonalter.github.io/bladetracker/assets/screenshot-blade-list.png",
-  "downloadUrl": "https://apps.apple.com/app/bladetracker/id6755408995"
+  "screenshot": "{{ '/assets/screenshot-blade-list.png' | absolute_url }}",
+  "downloadUrl": "{% include appstore-url.html ct="website" %}",
+  "sameAs": ["{{ site.appstore_listing_url }}"]
 }
 </script>
 
@@ -25,11 +28,15 @@
   "@context": "https://schema.org",
   "@type": "Organization",
   "name": "BladeTracker",
-  "url": "https://bladetracker.com",
-  "logo": "https://jonalter.github.io/bladetracker/assets/icon-rounded-280.png",
+  "url": "{{ '/' | absolute_url }}",
+  "logo": "{{ '/assets/icon-rounded-280.png' | absolute_url }}",
+  "sameAs": [
+    "{{ site.appstore_listing_url }}",
+    "https://github.com/jonalter"
+  ],
   "contactPoint": {
     "@type": "ContactPoint",
-    "email": "jalterapps@gmail.com",
+    "email": "{{ site.email_support }}",
     "contactType": "Customer Support"
   }
 }

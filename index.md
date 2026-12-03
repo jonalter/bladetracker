@@ -1,8 +1,11 @@
 ---
 layout: home
-title: BladeTracker - Skate sharpening logbook
+title: "BladeTracker: Skate Sharpening Log App for iPhone & iPad"
+description: "Log every skate sharpening: hollow (ROH), shop, cost, blade swaps and how the edges felt. Free iPhone and iPad app for hockey players and figure skaters."
 ---
 <div class="home-wrapper">
+  <h1 class="page-title">Skate sharpening log for iPhone and iPad</h1>
+  <p class="lede">BladeTracker is a free iPhone and iPad app that logs every skate sharpening: the date, the hollow (ROH), who sharpened your blades and what it cost.</p>
   <p class="lede">BladeTracker keeps your steel ready for game time with a clean, always-synced log of sharpenings, installs, and notes. Built for hockey players who never want to wonder when they last touched their edges.</p>
 
   <div class="hero-surface">
@@ -12,7 +15,7 @@ title: BladeTracker - Skate sharpening logbook
         <div class="feature-grid">
           <div class="feature">
             <p class="feature-title">Sharpenings</p>
-            <p class="feature-text">Log hollow, shop/tech, and cost so you never guess again.</p>
+            <p class="feature-text">Log the hollow (ROH), shop/tech, and cost so you never guess again.</p>
           </div>
           <div class="feature">
             <p class="feature-title">Installs &amp; swaps</p>
@@ -28,7 +31,7 @@ title: BladeTracker - Skate sharpening logbook
           </div>
         </div>
         <div class="cta-row">
-          <a href="{{ site.appstore_url }}" class="app-store" rel="external nofollow">
+          <a href="{% include appstore-url.html ct="home-hero" %}" class="app-store" rel="external nofollow">
             <img src="{{ '/assets/app-store-black.svg' | prepend: site.baseurl }}" alt="Download on the App Store">
           </a>
           <span class="secondary-note">Built for players who sharpen on a schedule, not a guess.</span>
@@ -69,7 +72,7 @@ title: BladeTracker - Skate sharpening logbook
     <h3>Built for Hockey Players Who Take Their Edge Seriously</h3>
     <p>Whether you're a competitive hockey player, beer league enthusiast, or skate parent managing multiple sets of steel, BladeTracker helps you:</p>
     <ul>
-      <li><strong>Never Forget When You Sharpened</strong> — Log every sharpening with date, hollow depth, shop/tech name, and cost</li>
+      <li><strong>Never Forget When You Sharpened</strong> — Log every sharpening with date, hollow (ROH), shop/tech name, and cost</li>
       <li><strong>Track Multiple Pairs of Blades</strong> — Manage tournament steel, practice blades, and backup pairs all in one place</li>
       <li><strong>Know When to Swap</strong> — See exactly when blades were installed or removed from your skates</li>
       <li><strong>Remember How They Felt</strong> — Add performance notes after skating to track bite, glide, and edge quality</li>
@@ -79,7 +82,7 @@ title: BladeTracker - Skate sharpening logbook
     <h2>Features Hockey Players Love</h2>
 
     <h3>Sharpening History That Sticks</h3>
-    <p>Record every detail: hollow radius (5/8", 1/2", custom), who sharpened them, cost, and optional notes. See your complete sharpening timeline at a glance.</p>
+    <p>Record every detail: hollow (ROH, radius of hollow: 5/8", 1/2", custom), who sharpened them, cost, and optional notes. See your complete sharpening timeline at a glance.</p>
 
     <h3>Blade Swap Tracking</h3>
     <p>Installing fresh steel for playoffs? Swapping back to practice blades? Log every install and removal with dates and optional notes about why you made the swap.</p>
@@ -106,7 +109,7 @@ title: BladeTracker - Skate sharpening logbook
     <p>No clutter. No complexity. Just a clean, fast logbook for your blade maintenance. Available now for iPhone and iPad.</p>
 
     <div class="cta-bottom">
-      <a href="{{ site.appstore_url }}" class="app-store" rel="external nofollow">
+      <a href="{% include appstore-url.html ct="home-footer" %}" class="app-store" rel="external nofollow">
         <img src="{{ '/assets/app-store-black.svg' | prepend: site.baseurl }}" alt="Download on the App Store">
       </a>
     </div>

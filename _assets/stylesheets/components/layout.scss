@@ -20,12 +20,12 @@ body > header {
     filter: blur(6px);
   }
 
-  h1 {
+  .site-name {
     margin-top: 1.2em;
     color: #fff;
   }
 
-  h2 {
+  .tagline {
     margin-bottom: 20px;
     color: rgba(255, 255, 255, 0.82);
   }
@@ -85,13 +85,13 @@ body > header {
       margin: 0 auto 1em;
     }
 
-    h1 {
+    .site-name {
       margin-top: 0;
       font-size: 36px;
       line-height: 1.1;
     }
 
-    h2 {
+    .tagline {
       font-size: 20px;
     }
   }
@@ -103,7 +103,7 @@ body > header {
 //   }
 // }
 
-h1 {
+h1, .site-name {
   font-family: $avenir-heavy;
   font-size: 52px;
   font-weight: 700;
@@ -115,7 +115,7 @@ h1 {
   }
 }
 
-h2 {
+h2, .tagline {
   font-family: $avenir-light;
   font-size: 28px;
   font-weight: 500;
