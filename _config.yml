@@ -9,8 +9,23 @@ url: "https://jonalter.github.io" # the base hostname & protocol for your site
 
 # SEO
 # blade,skate,sharpening,hockey,edges,logbook,maintenance,gear,tracker
-title: BladeTracker – Skate Blade Sharpening Log for iPhone and iPad
-description: Track ice hockey skate blade sharpenings, swaps, and performance with BladeTracker for iPhone and iPad. Log hollow depths, manage multiple blade sets, and sync with iCloud. Free download.
+# `title` is the brand (jekyll-seo-tag uses it for og:site_name). Each page sets
+# its own full <title> in front matter; see _layouts/default.html.
+title: BladeTracker
+description: "Log every skate sharpening: hollow (ROH), shop, cost, blade swaps and how the edges felt. Free iPhone and iPad app for hockey players and figure skaters."
+
+# Share image (og:image / twitter:image) for every page, via jekyll-seo-tag
+defaults:
+  - scope:
+      path: ""
+    values:
+      image:
+        path: /assets/screenshot-blade-list.png
+        width: 554
+        height: 1200
+        alt: BladeTracker blade list showing which set of skate blades needs sharpening
+      twitter:
+        card: summary
 
 # favicon
 favicon: /favicon.png
@@ -20,7 +35,13 @@ exclude: ['Rakefile', 'Gemfile', 'Gemfile.lock', 'vendor', 'vendor/**/*', 'vendo
 markdown: kramdown
 
 # App Store
-appstore_url: https://apps.apple.com/app/bladetracker/id6755408995
+# Every App Store link is built by _includes/appstore-url.html, which adds
+# campaign tracking: ?pt=<provider token>&ct=<placement>&mt=8.
+# Results: App Store Connect > App Analytics > Acquisition > Campaigns.
+appstore_url: https://apps.apple.com/app/apple-store/id6755408995
+appstore_provider_token: "514381"
+# Plain listing URL, for structured data (sameAs)
+appstore_listing_url: https://apps.apple.com/us/app/bladetracker-skate-sharpening/id6755408995
 
 # Screenshots
 screenshots: []

@@ -1,0 +1,8 @@
+{%- comment -%}
+  App Store link with campaign tracking.
+  Usage: {% include appstore-url.html ct="header" %}
+  ct names where the link sits (header, home-hero, home-footer...); it defaults to "website".
+{%- endcomment -%}
+{%- assign ct = include.ct | default: "website" -%}
+{%- capture appstore_link -%}{{ site.appstore_url }}?pt={{ site.appstore_provider_token }}&ct={{ ct }}&mt=8{%- endcapture -%}
+{{- appstore_link -}}

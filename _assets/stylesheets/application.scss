@@ -80,6 +80,13 @@ ul.list {
   }
 }
 
+// Page heading (the one <h1> in each page's content). Looks like the old <h3>.
+h1.page-title {
+  font-size: 30px;
+  margin-bottom: 0.5em;
+  color: $light-text-color;
+}
+
 h3 {
   font-family: $avenir-heavy;
   font-weight: 700;

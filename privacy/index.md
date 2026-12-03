@@ -1,9 +1,11 @@
 ---
 layout: default
-title: BladeTracker - Privacy
-description: BladeTracker privacy policy - how we handle your ice hockey blade sharpening data, iCloud sync, and personal information.
+title: BladeTracker Privacy Policy
+description: Your sharpening log stays on your devices and in your own iCloud. Optional anonymous crash and usage data only if you opt in. Read the full policy.
 ---
-### Privacy
+<h1 class="page-title">Privacy Policy</h1>
+
+*Last updated: December 3, 2026*
 
 **Your blade data stays with you.** All your sharpening history, performance notes, and blade records are stored privately on your devices and in your personal iCloud account. We never access, collect, or sell your data—period.
 
@@ -30,7 +32,7 @@ To help us catch bugs and improve BladeTracker, you can choose to share anonymou
 **What we collect (only if you opt in):**
 - Crash reports with technical diagnostics (no personal data)
 - Anonymous feature usage patterns (which screens you visit, not what you enter)
-- Device model and iOS/macOS version for compatibility
+- Device model and operating system version for compatibility
 
 **What we never collect:**
 - Your blade names, sharpening records, or performance notes
@@ -43,4 +45,8 @@ Toggle "Share anonymous usage analytics" in Settings to enable or disable this a
 
 We use Firebase Analytics and Crashlytics (Google) for optional data collection, both of which meet Apple's privacy standards. Learn more: [firebase.google.com/support/privacy](https://firebase.google.com/support/privacy)
 
-**Questions?** We're always here to help. Reach us anytime: [{{ site.email_contact }}](mailto:{{ site.email_contact }}?subject={{ site.name }} Privacy Question)
+#### This Website
+
+This website uses Google Analytics to count visits and see which pages are read. It is separate from the app and never sees your blade data.
+
+**Questions?** I'm always happy to help. Reach us anytime: [{{ site.email_contact }}](mailto:{{ site.email_contact }}?subject={{ site.name }} Privacy Question)

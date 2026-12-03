@@ -1,9 +1,9 @@
 ---
 layout: default
-title: BladeTracker - Support
-description: Learn how to use BladeTracker to track ice hockey blade sharpenings, manage multiple pairs of steel, and log blade performance. Complete guide with FAQ for hockey blade maintenance.
+title: "BladeTracker Support: Help and FAQ"
+description: How to add skates and blades, log a sharpening, track swaps and sync with iCloud. Answers to common BladeTracker questions, plus how to reach the developer.
 ---
-### Support
+<h1 class="page-title">Support</h1>
 
 <p class="support-links">
   <a href="#getting-started">Getting started</a> ·
@@ -92,7 +92,7 @@ description: Learn how to use BladeTracker to track ice hockey blade sharpenings
       <h4>Getting started</h4>
       <ul class="list-steps">
         <li><span class="step-label">Add your skates and blades</span><span class="step-text">Create a blade for each set of steel you skate on (tournament, practice, backup).</span></li>
-        <li><span class="step-label">Log a sharpening</span><span class="step-text">Record the hollow, shop/tech, and cost so you always know who touched your edges.</span></li>
+        <li><span class="step-label">Log a sharpening</span><span class="step-text">Record the hollow (ROH), shop/tech, and cost so you always know who touched your edges.</span></li>
         <li><span class="step-label">Install or swap</span><span class="step-text">Track when a set was mounted or pulled off your holders.</span></li>
         <li><span class="step-label">Performance notes</span><span class="step-text">Capture how the edges felt after a skate—bite, glide, or anything off.</span></li>
       </ul>
@@ -120,7 +120,7 @@ description: Learn how to use BladeTracker to track ice hockey blade sharpenings
       </div>
       <div class="qa">
         <p class="q">What if the app is missing a feature I want?</p>
-        <p class="a">Tell us what you need at <a href="mailto:{{ site.email_support }}">{{ site.email_support }}</a>—we prioritize requests from players.</p>
+        <p class="a">Tell me what you need at <a href="mailto:{{ site.email_support }}">{{ site.email_support }}</a>. I prioritize requests from players.</p>
       </div>
       <div class="qa">
         <p class="q">How do I track multiple pairs of blades?</p>
@@ -138,7 +138,7 @@ description: Learn how to use BladeTracker to track ice hockey blade sharpenings
 
     <div class="support-card callout" id="need-help">
       <h4>Need help?</h4>
-      <p>Just <a href="mailto:{{ site.email_support }}">email us</a> and we'll take care of you.</p>
+      <p>Just <a href="mailto:{{ site.email_support }}">email me</a> and I'll take care of you.</p>
     </div>
   </div>
 </div>
