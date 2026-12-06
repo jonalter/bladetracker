@@ -59,7 +59,7 @@ Some shops offer a flat-bottom V (FBV) grind instead of a round hollow. Flat-bot
 4. **Try a new hollow in practice first,** not right before a game.
 5. **Write down how it felt.** Stops, crossovers, tight turns. Without notes you're comparing this week's skate with a memory.
 
-How often to sharpen is a separate question (see "How often to sharpen skates"). If edges stop holding whatever the hollow, the steel may be done: see [When to replace hockey skate blades]({{ site.baseurl }}/when-to-replace-skate-blades/).
+How often to sharpen is a separate question (see "[How often to sharpen skates]({{ site.baseurl }}/how-often-to-sharpen-skates/)"). If edges stop holding whatever the hollow, the steel may be done: see [When to replace hockey skate blades]({{ site.baseurl }}/when-to-replace-skate-blades/).
 
 ## FAQ
 
