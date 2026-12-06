@@ -16,6 +16,12 @@ layout: null
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>{{ site.url }}{{ site.baseurl }}/when-to-replace-skate-blades/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>{{ site.url }}{{ site.baseurl }}/contact/</loc>
     <lastmod>{{ site.time | date_to_xmlschema }}</lastmod>
     <changefreq>yearly</changefreq>
