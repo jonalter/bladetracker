@@ -37,6 +37,13 @@
   <footer class="grater grater-container">
     <div>
       &copy; {{ site.company }}
+      {%- if site.data.guides.size > 0 %}
+      <p class="footer-guides" style="margin: 0.3em 0 0; font-size: 0.85em;">Guides:
+        {%- for guide in site.data.guides %}
+        <a href="{{ guide.url | prepend: site.baseurl }}">{{ guide.short }}</a>{% unless forloop.last %} ·{% endunless %}
+        {%- endfor %}
+      </p>
+      {%- endif %}
     </div>
     <div>
       <ul>
