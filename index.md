@@ -65,6 +65,13 @@ description: "Log every skate sharpening: hollow (ROH), shop, cost, blade swaps 
     </div>
   </div>
 
+  <nav class="guides-line" aria-label="Guides">
+    <span class="guides-label">Guides</span>
+    {%- for guide in site.data.guides %}
+    <a href="{{ guide.url | prepend: site.baseurl }}">{{ guide.title }}</a>
+    {%- endfor %}
+  </nav>
+
   <div class="content-section">
     <h2>Why Track Your Blade Sharpenings?</h2>
     <p>Every ice hockey player knows that blade maintenance is critical to on-ice performance. But tracking when your skates were sharpened, what hollow was used, which shop did the work, and how your blades felt afterward? That's where BladeTracker comes in.</p>
@@ -146,6 +153,22 @@ description: "Log every skate sharpening: hollow (ROH), shop, cost, blade swaps 
   margin: 10px 0;
   color: #444;
   font-size: 1.05em;
+}
+.guides-line {
+  margin: 22px 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 18px;
+  font-size: 1em;
+}
+.guides-label {
+  font-weight: 700;
+  color: #0a1f3d;
+}
+.guides-line a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
 }
 .cta-bottom {
   margin: 40px 0;

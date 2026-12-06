@@ -1,0 +1,8 @@
+# Guide pages, linked from the home page and the footer.
+# title: full guide name (home page); short: footer label; url: permalink.
+- title: "When to replace hockey skate blades"
+  short: "Replacing blades"
+  url: /when-to-replace-skate-blades/
+- title: "Skate hollow (ROH) explained: how to pick your radius"
+  short: "Hollow (ROH)"
+  url: /skate-hollow-roh-guide/
